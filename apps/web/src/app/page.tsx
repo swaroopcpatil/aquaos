@@ -18,6 +18,15 @@ export default function Dashboard() {
         </p>
       </section>
       <div className="grid gap-6 md:grid-cols-2">
+        <Card className="border-aqua/60 md:col-span-2">
+          <CardTitle lang="kn">ರೈತರಿಗಾಗಿ ಸರಳ ಕ್ಯಾಲ್ಕುಲೇಟರ್ · Simple calculator for farmers</CardTitle>
+          <p className="text-sm text-slate-300">
+            Answer a few questions in feet, in Kannada or English, and get the motor HP you need.
+          </p>
+          <Link href="/simple" className={`${linkButtonClass()} mt-4`}>
+            <span lang="kn">ಮೋಟಾರ್ HP ತಿಳಿಯಿರಿ</span> · Find motor HP
+          </Link>
+        </Card>
         <ApiStatus />
         <Card>
           <CardTitle>Borewell hydraulic analysis</CardTitle>

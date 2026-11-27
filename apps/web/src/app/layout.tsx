@@ -19,9 +19,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="text-lg font-bold tracking-tight text-white focus-visible:outline-2 focus-visible:outline-aqua">
               Aqua<span className="text-aqua">OS</span>
             </Link>
-            <nav aria-label="Main" className="flex gap-2">
+            <nav aria-label="Main" className="flex flex-wrap justify-end gap-x-2">
               <Link href="/" className={navLink}>Dashboard</Link>
-              <Link href="/calculator" className={navLink}>Calculator</Link>
+              <Link href="/simple" className={navLink}>Farmer calculator</Link>
+              <Link href="/calculator" className={navLink}>Engineering calculator</Link>
             </nav>
           </div>
         </header>

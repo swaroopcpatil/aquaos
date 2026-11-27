@@ -12,6 +12,7 @@ Included in this slice:
 - PostgreSQL schema with Row Level Security (SQL only, not yet wired to the API)
 - Deterministic hydraulic calculation engine with tests
 - Hydraulic calculator page wired to the real API
+- Simple farmer calculator (`/simple`) in Kannada and English: inputs in feet, answer as motor HP
 - AI advisor explain endpoint, using the mock provider
 
 Not built yet: authentication wired into the app, persistence of analyses, product catalogue UI, service management, real AI provider verification, Playwright end-to-end tests, deployment.
